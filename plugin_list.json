@@ -1,7 +1,7 @@
 {
 	"com.rosepen.focus": {
 		"name": "Focus",
-		"icon":"Checkbook",
+		"icon":"CheckBook",
 		"author": "Rosepen Studios",
 		"description":"The Focus plugin allows you to track how much time you spend working and then distribute it among projects, to keep organized.",
 		"versions": ["0.3_1.0","0.2_1.0","0.1_1.0"],
