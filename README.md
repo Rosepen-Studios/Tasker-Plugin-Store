@@ -17,11 +17,12 @@ If you are a plugin developer and would like to submit your plugin to the Tasker
 2. Provide the following information in your submission:
 	 - Plugin name
 	 - Author name
-	 - Plugin icon, the name of the icon you wish to be displayed alongside your plugin
+	 - The code-name of the icon you wish to be displayed alongside your plugin
 	 - Description of the plugin and its functionality
 	 - Link to the plugin's source code repository (needs to be public on GitHub)
 	 - A list of the version codes your plugin has available, along with the GitHub link for each of those releases (e.g., "1.0_0.1", "1.1_1.3"). If you don't know what these are, please see the [Plugin Publishing Guide](https://rosepen-studios.gitbook.io/tasker/guides/guides/11.-publishing)
 	 - Your plugins ID (needs to follow the format "com.developername.pluginname", e.g., "com.rosepen.focus")
+	 - The name of the store category you want your plugin published under
 	 - Any additional information you think is relevant for your plugin submission.
 3. Publsih your request and wait for a response from us. We will review your submission and get back to you.
 
@@ -30,6 +31,8 @@ Please not that for security and privacy reasons, we do not accept plugins that 
 ## Removing Your Plugin
 You can at any point remove your plugin from the store by creating a new issue in this repository using the "Plugin Removal" template. Please provide the plugin's name and ID, and we will remove it from the store.
 
+## Reporting Plugins
+If you believe a plugin has violated Tasker's Terms of Use and needs to be removed from the store, please open a new issue using the "Plugin Report" template and provide the requested info. We will review the plugin and take according action.
 <br>
 <div align="center">
 
