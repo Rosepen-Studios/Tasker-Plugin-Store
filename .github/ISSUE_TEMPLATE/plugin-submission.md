@@ -11,9 +11,10 @@ Please fill out the following information:
 
 - Plugin name:
 - Plugin author
+- Plugin icon:
 - Plugin description: 
 - Plugin repository link:
-- Plugin category
+- Plugin category:
 - Version codes supported by your plugin:
 - Plugin ID: 
 
