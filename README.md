@@ -16,6 +16,8 @@ If you are a plugin developer and would like to submit your plugin to the Tasker
 1. Create a new issue in this repository using the "Plugin Submission" template.
 2. Provide the following information in your submission:
 	 - Plugin name
+	 - Author name
+	 - Plugin icon, the name of the icon you wish to be displayed alongside your plugin
 	 - Description of the plugin and its functionality
 	 - Link to the plugin's source code repository (needs to be public on GitHub)
 	 - A list of the version codes your plugin has available, along with the GitHub link for each of those releases (e.g., "1.0_0.1", "1.1_1.3"). If you don't know what these are, please see the [Plugin Publishing Guide](https://rosepen-studios.gitbook.io/tasker/guides/guides/11.-publishing)
